@@ -33,7 +33,7 @@ export const Home = () => {
       {/* Right Section (flex-1) */}
       <div
         className="bg-cover bg-center rounded-2xl"
-        style={{ backgroundImage: `url(${assets.bg1})` }}
+        style={{ backgroundImage: `url(${assets.bg2})` }}
       ></div>
     </section>
   );

@@ -44,11 +44,15 @@ event.preventdefault();
               {/* Age */}
               <div>
                 <label className="block font-medium text-gray-800 mb-2">Age</label>
-                <input
-                  type="number"
-                  placeholder="Enter your age"
-                  className="w-full px-4 py-3 rounded-lg bg-gradient-to-r from-pink-400 to-red-400 text-white placeholder-white focus:outline-none"
-                />
+<input
+  type="number"
+  placeholder="Enter your age"
+  min={18}
+  defaultValue={18}
+  className="w-full px-4 py-3 rounded-lg bg-gradient-to-r from-pink-400 to-red-400 text-white placeholder-white 
+             focus:outline-none appearance-none"
+/>
+
               </div>
 
               {/* Work */}
