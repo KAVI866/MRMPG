@@ -4,9 +4,9 @@ export const About = () => {
   const image1 =
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSST8kQ_RkklRu6AOHVOpZhR5pAlKTyzx8gBw&s";
   const image2 =
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtdVyvensGAPWt0FtBDK2-rTzPHTO0k3s5pQ&s";
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPrhBYHffkxOxhjZxQGcWA2Db4REmzXn0jKw&s";
   const image3 =
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROEIfFzcdVr4vbMf1AdklxW1x1SmiiHteQQg&s";
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjs7imc8m2xD_tPzmCyRBSBSvGoxGPnFLbHA&s";
 
   return (
     <section className="px-6 py-10 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-5">
@@ -20,7 +20,7 @@ export const About = () => {
        <img
           src={image1}
           alt="PG Room 1"
-          className="w-full h-64 object-cover rounded-tl-3xl rounded-bl-3xl sm:col-span-2"
+          className="w-full h-64 object-cover rounded-3xl rounded-bl-3xl sm:col-span-2"
         /> 
         
         </div>
@@ -37,20 +37,20 @@ export const About = () => {
           – The Heartful Warden
         </footer>
       </blockquote>
-      <div className="relative grid sm:grid-cols-3 gap-4 overflow-hidden bg-amber-300 mb-8">
+      <div className="relative  overflow-hidden">
        <p className="absolute h-12  w-4/6 sm:w-72 bg-white right-[-10px] rounded-2xl top-[-10px]"></p>
         <img
           src={image2}
-          alt="PG Room 2"
-          className="w-full  h-64 object-cover rounded-tl-3xl rounded-bl-3xl sm:col-span-2"
-        />
+          alt="PG Room 1"
+          className="w-full h-64 object-cover rounded-3xl rounded-bl-3xl sm:col-span-2"
+        /> 
       </div>
       </div>
-      <div className="grid sm:grid-cols-2 gap-4 mt-8 bg-amber-300">
+      <div className="relative h-screen  overflow-hidden">
         <img
           src={image3}
           alt="PG Room 3"
-          className="w-full h-64 object-cover rounded-tl-3xl rounded-bl-3xl"
+          className="w-full h-screen object-cover rounded-3xl "
         />
         
       </div>

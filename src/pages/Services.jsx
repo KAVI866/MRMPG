@@ -58,8 +58,8 @@ export const Services = () => {
         {/* Left Side - Services */}
         <div className="relative bg-white rounded-3xl shadow-lg border border-gray-200 p-8">
           {/* Floating Heading */}
-          <h2 className="absolute -top-6 right-25 sm:right-30 translate-x-1/2 bg-white px-1 sm:px-6 py-2 text-sm sm:text-lg font-bold text-gray-900 rounded-lg shadow-md border border-gray-200">
-            What our residents <br /> Services
+          <h2 className="absolute w-52 bg-white -top-5 md:w-80  right-35 sm:right-45 translate-x-1/2  px-1 sm:px-6 py-2 text-sm sm:text-lg font-bold text-gray-900 rounded-lg shadow-md border border-gray-200">
+            What our residents Services
           </h2>
 
           {/* Service List */}
