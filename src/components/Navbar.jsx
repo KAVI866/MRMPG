@@ -73,8 +73,7 @@ const filter=navItems.filter(item=>item.name!=='Registration');
               className="flex items-center gap-4 mt-4 ml-3 cursor-pointer"
               onClick={() => setMenuOpen(false)}
             >
-              <img src={assets.back} className="rotate-180 w-6 h-6" alt="Back" />
-              <h1 className="font-medium">Back</h1>
+              <img src={assets.back} className="rotate-180 active:rotate-0 w-10 h-10 transition-all delay-75" alt="Back" />
             </div>
 
             {/* Menu Items */}

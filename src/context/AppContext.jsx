@@ -1,13 +1,16 @@
-import React, { createContext, useState } from "react";
+// context/AppContext.jsx
+import { createContext, useState } from "react";
 
 export const AppContext = createContext();
 
-export const AppProvider = ({ children }) => {
-  const [user, setUser] = useState(null);
+const AppContextProvider = ({ children }) => {
+  const [navmap, setNavmap] = useState("");
 
   return (
-    <AppContext.Provider value={{ user, setUser }}>
+    <AppContext.Provider value={{ navmap, setNavmap }}>
       {children}
     </AppContext.Provider>
   );
 };
+
+export default AppContextProvider;
