@@ -13,9 +13,11 @@ const Navbar = () => {
     { path: "/branches", name: "Branches" },
     { path: "/branch-video", name: "Our Branch Videos" },
     { path: "/register", name: "Registration" },
-    { path: "/contact", name: "Contact" },
+    {path:"/payment",name:"Payment"},
+    { path: "/contact", name: "Contact" }
+    
   ];
-const filter=navItems.filter(item=>item.name!=='Registration');
+const filter=navItems.filter(item=>item.name!=='Registration' && item.name!=='Payment');
   return (
     <header className="bg-white shadow-md relative z-50">
       <div className="flex justify-between items-center px-6 py-4">
@@ -50,6 +52,14 @@ const filter=navItems.filter(item=>item.name!=='Registration');
             className="bg-primary text-white px-4 py-2 rounded-full hover:bg-primary/90 transition"
           >
             Register
+          </Link>
+
+          {/* Payment button */}
+           <Link
+            to="/payment"
+            className="bg-primary text-white px-4 py-2 rounded-full hover:bg-primary/90 transition"
+          >
+            Payment
           </Link>
         </nav>
 

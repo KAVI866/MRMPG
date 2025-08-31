@@ -29,6 +29,7 @@ export const Registration = () => {
     age: "",
     gender: "",
     phone: "",
+    userlocation:"",
     email: "",
     location: "",
     work: "",
@@ -40,20 +41,24 @@ export const Registration = () => {
   const [errors, setErrors] = useState({});
 
   // ✅ Validation
-  const validateStep1 = () => {
-    let newErrors = {};
-    if (formData.name.length <= 2)
-      newErrors.name = "Name must be more than 2 characters";
-    if (!formData.age || formData.age <= 15)
-      newErrors.age = "Age must be greater than 15";
-    if (!formData.gender) newErrors.gender = "Please select gender";
-    if (!/^\d{10}$/.test(formData.phone))
-      newErrors.phone = "Phone must be 10 digits";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email))
-      newErrors.email = "Enter valid email";
-    setErrors(newErrors);
-    return Object.keys(newErrors).length === 0;
-  };
+// ✅ Validation
+const validateStep1 = () => {
+  let newErrors = {};
+  if (formData.name.length <= 2)
+    newErrors.name = "Name must be more than 2 characters";
+  if (!formData.age || formData.age <= 15)
+    newErrors.age = "Age must be greater than 15";
+  if (!formData.gender) newErrors.gender = "Please select gender";
+  if (!/^\d{10}$/.test(formData.phone))
+    newErrors.phone = "Phone must be 10 digits";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email))
+    newErrors.email = "Enter valid email";
+  if (!/^[a-zA-Z0-9\s,.-]+$/.test(formData.userlocation) || formData.userlocation.length < 3) 
+    newErrors.userlocation = "Address must contain only letters, numbers, spaces, or , . - and be at least 3 characters";
+  setErrors(newErrors);
+  return Object.keys(newErrors).length === 0;
+};
+
 
   const validateStep2 = () => {
     let newErrors = {};
@@ -79,7 +84,6 @@ export const Registration = () => {
 
   const handleRegister = () => {
     if (validateStep3()) {
-      alert("Registration Successful");
       window.location.href = "/thank-you"; // replace with your redirect
     }
   };
@@ -147,6 +151,20 @@ export const Registration = () => {
             />
             {errors.age && <p className="text-red-500 text-sm">{errors.age}</p>}
 
+             <input
+              type="text"
+              placeholder="Enter your address"
+              value={formData.userlocation}
+              onChange={(e) => {
+                setFormData({ ...formData, userlocation: e.target.value });
+                setErrors((prev) => ({ ...prev, userlocation: "" }));
+              }}
+              className="w-full p-3 border rounded-lg focus:ring-2 focus:ring-primary"
+            />
+            {errors.userlocation && (
+              <p className="text-red-500 text-sm">{errors.userlocation}</p>
+            )}
+            
             <StyledSelect
               value={formData.gender}
               onChange={(e) => {

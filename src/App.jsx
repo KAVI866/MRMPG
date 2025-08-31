@@ -11,8 +11,9 @@ import { Video } from "./pages/Video";
 import { Registration } from "./pages/Registration";
 import { Contact } from "./pages/Contact";
 import { ThankYou } from "./pages/Thankyou";
+import { Payment } from "./pages/Payment";
 
-const App = () => {
+export const App = () => {
   return (
     <>
       <Navbar />
@@ -26,9 +27,10 @@ const App = () => {
         <Route path="/branch-video" element={<Video />} />
         <Route path="/register" element={<Registration />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/payment" element={<Payment/>}/>
       </Routes>
     </>
   );
 };
 
-export default App;
+

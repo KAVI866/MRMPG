@@ -4,10 +4,10 @@ import { createContext, useState } from "react";
 export const AppContext = createContext();
 
 const AppContextProvider = ({ children }) => {
-  const [navmap, setNavmap] = useState("");
+  const[text,setText]=useState("");
 
   return (
-    <AppContext.Provider value={{ navmap, setNavmap }}>
+    <AppContext.Provider value={{ text,setText }}>
       {children}
     </AppContext.Provider>
   );

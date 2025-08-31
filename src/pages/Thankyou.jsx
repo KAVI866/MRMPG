@@ -1,15 +1,15 @@
-import React from "react";
+import React, { useContext } from "react";
 import { useNavigate } from "react-router-dom";
-
+import { AppContext } from "../context/AppContext";
 export const ThankYou = () => {
   const navigate = useNavigate();
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50 p-6">
       <div className="bg-white p-10 rounded-2xl shadow-xl text-center max-w-md">
-        <h1 className="text-3xl font-bold text-pribg-primary mb-4">🎉 Thank You!</h1>
+        <h1 className="text-3xl font-bold text-pribg-primary mb-4">Thank You!</h1>
         <p className="text-gray-600 mb-6">
-          Your registration was successful.
+          Your progress was successful.
         </p>
         <button
           onClick={() => navigate("/")}
